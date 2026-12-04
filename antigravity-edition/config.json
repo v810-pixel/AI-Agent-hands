@@ -1,0 +1,11 @@
+{
+  "width": 290,
+  "height": 156,
+  "margin_right": 152,
+  "margin_bottom": 26,
+  "fps": 45,
+  "opacity": 0.96,
+  "hide_when_unfocused": false,
+  "always_visible_in_idle": true,
+  "idle_opacity": 0.68
+}

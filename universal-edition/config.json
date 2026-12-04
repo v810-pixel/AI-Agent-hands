@@ -1,0 +1,14 @@
+{
+  "width": 290,
+  "height": 156,
+  "margin_right": 36,
+  "margin_bottom": 48,
+  "fps": 45,
+  "opacity": 0.96,
+  "target_process": "",
+  "hide_when_unfocused": false,
+  "always_visible_in_idle": true,
+  "idle_opacity": 0.68,
+  "activity_mode": "keyboard",
+  "watch_file": ""
+}
